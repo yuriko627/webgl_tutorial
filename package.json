@@ -1,0 +1,17 @@
+{
+  "name": "webgl_tutorial",
+  "version": "1.0.0",
+  "main": "01.hello-world.js",
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "vite": "^7.1.9"
+  }
+}
