@@ -49,6 +49,7 @@ void main()
 
 /*
 Note:
+- Overall Flow, you write two shader programs, Vertex Shader and Fragment Shader, and "compile", "link", and "use" them. Then, they will be executed in GPU for your draw call such as "drawArrays".
 - For both Vertex Shader and Fragment Shader, you have to do the following step:
 1. Create shader by calling gl.createShader(gl.VERTEX_SHADER)
 2. Set GLSL source by calling gl.shaderSource(vertexShader, vertexShaderSource)
