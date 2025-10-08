@@ -69,7 +69,7 @@ void main()
   ])
   gl.drawArrays(gl.POINTS, 0, 1)
 
-  // draw another smaller square on the right hand side
+  // separate draw call: draw another smaller square on the right hand side
   gl.uniform2f(uPositionLoc, 0.7, -0.3)
   gl.uniform1f(uPointSizeLoc, 25)
   gl.drawArrays(gl.POINTS, 0, 1)
